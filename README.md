@@ -1,4 +1,4 @@
-# Retail_Store_SQL_Project
+# Retail_Store-SQL_Project
 Retail Store SQL project in MySQL: 6-table relational schema with ER diagram and 40+ queries covering basics, joins, aggregations, subqueries, and set operations.
 
 A MySQL database project modeling a retail store's operations, from customers and products to orders, payments, and reviews.
